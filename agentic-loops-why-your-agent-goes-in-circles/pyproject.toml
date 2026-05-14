@@ -1,0 +1,11 @@
+[project]
+name = "agentic-loops-companion"
+version = "0.1.0"
+description = "Companion code for the All Things Agentic post 'Why Your Agent Goes In Circles'"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.50",
+    "openai-agents>=0.17",
+    "pytest>=8.0",
+    "python-dotenv>=1.0",
+]
