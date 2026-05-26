@@ -11,6 +11,7 @@ belongs to and explains how to run the code.
 | Folder | Post |
 |---|---|
 | [`agentic-loops-why-your-agent-goes-in-circles`](./agentic-loops-why-your-agent-goes-in-circles) | [Why Your Agent Goes In Circles](https://allthingsagentic.org/agentic-loops-why-your-agent-goes-in-circles/) |
+| [`your-first-real-agent`](./your-first-real-agent) | [Your First Real Agent](https://allthingsagentic.org/your-first-real-agent/) |
 
 ## Running the examples
 
