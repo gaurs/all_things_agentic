@@ -126,7 +126,7 @@ def fetch_list(url: str, query: str) -> str:
     return f"error: could not fetch a README for {url}"
 
 
-# --- memory layer (lifted from post 4's pair.py) ----------------------------
+# --- memory layer (lifted from post pair.py from post https://allthingsagentic.org/memory-why-your-agent-forgets-you/) ----------------------------
 
 class Memory:
     """Tiny vector-store memory over a local Chroma collection.
